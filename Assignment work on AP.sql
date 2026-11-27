@@ -127,7 +127,7 @@ ORDER BY
 
 
 
---Query on parks_recreation DB, which includes employee_demographics, employee_salary and parks_departments
+--Query on parks_recreation DB, which includes employee_demographics, employee_salary and parks_departments tables
 -- SELECT STATEMENET
  
  SELECT *
